@@ -1,0 +1,363 @@
+1
+00:00:00,250 --> 00:00:01,744
+Todos la hemos tenido, pero
+
+2
+00:00:01,744 --> 00:00:03,010
+¿sabes cómo se produce la
+
+3
+00:00:03,010 --> 00:00:04,844
+fiebre? No es que el cuerpo se
+
+4
+00:00:04,844 --> 00:00:05,619
+sobrecaliente:
+
+5
+00:00:05,619 --> 00:00:06,999
+es el hipotálamo subiendo su
+
+6
+00:00:06,999 --> 00:00:07,775
+termostato.
+
+7
+00:00:07,775 --> 00:00:08,985
+Vamos paso a paso.
+
+8
+00:00:09,885 --> 00:00:11,509
+La fiebre es una temperatura
+
+9
+00:00:11,509 --> 00:00:13,379
+central de 38 °C o más por un
+
+10
+00:00:13,379 --> 00:00:14,959
+aumento del punto de ajuste
+
+11
+00:00:14,959 --> 00:00:15,960
+hipotalámico.
+
+12
+00:00:15,960 --> 00:00:17,919
+En la hipertermia, el punto de
+
+13
+00:00:17,919 --> 00:00:19,098
+ajuste es normal:
+
+14
+00:00:19,098 --> 00:00:20,990
+falla la pérdida de calor y los
+
+15
+00:00:20,990 --> 00:00:22,615
+antipiréticos no sirven.
+
+16
+00:00:23,515 --> 00:00:25,098
+El centro termorregulador está
+
+17
+00:00:25,098 --> 00:00:26,489
+en el área preóptica del
+
+18
+00:00:26,489 --> 00:00:27,815
+hipotálamo anterior.
+
+19
+00:00:27,815 --> 00:00:29,569
+Fija un punto de ajuste cercano
+
+20
+00:00:29,569 --> 00:00:31,131
+a 37 °C, equilibrando la
+
+21
+00:00:31,131 --> 00:00:32,608
+producción y la pérdida de
+
+22
+00:00:32,608 --> 00:00:33,271
+calor.
+
+23
+00:00:34,171 --> 00:00:36,297
+Paso 1: todo empieza con un
+
+24
+00:00:36,297 --> 00:00:38,164
+pirógeno exógeno, como el
+
+25
+00:00:38,164 --> 00:00:40,109
+lipopolisacárido o LPS de las
+
+26
+00:00:40,109 --> 00:00:41,924
+bacterias gramnegativas.
+
+27
+00:00:41,924 --> 00:00:43,687
+Los macrófagos lo reconocen
+
+28
+00:00:43,687 --> 00:00:45,891
+mediante el receptor TLR4, que
+
+29
+00:00:45,891 --> 00:00:47,317
+activa a NF-κB.
+
+30
+00:00:48,217 --> 00:00:50,494
+Paso 2: el macrófago libera
+
+31
+00:00:50,494 --> 00:00:52,108
+pirógenos endógenos:
+
+32
+00:00:52,108 --> 00:00:54,385
+las citocinas IL-1β, IL-6 y
+
+33
+00:00:54,385 --> 00:00:56,835
+TNF-α. Viajan por la sangre
+
+34
+00:00:56,835 --> 00:00:59,487
+hasta el cerebro, pero no cruzan
+
+35
+00:00:59,487 --> 00:01:01,821
+la barrera hematoencefálica.
+
+36
+00:01:02,721 --> 00:01:05,684
+Paso 3: actúan en el OVLT, una
+
+37
+00:01:05,684 --> 00:01:06,971
+zona sin barrera
+
+38
+00:01:06,971 --> 00:01:08,557
+hematoencefálica.
+
+39
+00:01:08,557 --> 00:01:10,921
+Ahí, el endotelio activa la
+
+40
+00:01:10,921 --> 00:01:13,555
+fosfolipasa A2 y la COX-2, que
+
+41
+00:01:13,555 --> 00:01:15,889
+convierten el ácido araquidónico
+
+42
+00:01:15,889 --> 00:01:17,894
+en prostaglandina E2.
+
+43
+00:01:18,794 --> 00:01:21,085
+Paso 4: la PGE2 se une a
+
+44
+00:01:21,085 --> 00:01:23,318
+receptores EP3 en las neuronas
+
+45
+00:01:23,318 --> 00:01:25,841
+preópticas, disminuye el AMPc y
+
+46
+00:01:25,841 --> 00:01:28,190
+eleva el punto de ajuste.
+
+47
+00:01:28,190 --> 00:01:31,089
+Ahora, para el hipotálamo, 37 °C
+
+48
+00:01:31,089 --> 00:01:32,858
+es demasiado frío.
+
+49
+00:01:33,758 --> 00:01:35,817
+Paso 5: el cuerpo responde como
+
+50
+00:01:35,817 --> 00:01:36,984
+si tuviera frío:
+
+51
+00:01:36,984 --> 00:01:38,632
+vasoconstricción periférica,
+
+52
+00:01:38,632 --> 00:01:40,554
+escalofríos, termogénesis en la
+
+53
+00:01:40,554 --> 00:01:42,224
+grasa parda y conductas como
+
+54
+00:01:42,224 --> 00:01:43,368
+buscar abrigo.
+
+55
+00:01:43,368 --> 00:01:45,038
+La temperatura sube hasta el
+
+56
+00:01:45,038 --> 00:01:46,686
+nuevo punto de ajuste.
+
+57
+00:01:47,586 --> 00:01:49,311
+Por eso la fiebre tiene tres
+
+58
+00:01:49,311 --> 00:01:51,263
+fases: escalofrío, cuando la
+
+59
+00:01:51,263 --> 00:01:53,056
+temperatura está por debajo del
+
+60
+00:01:53,056 --> 00:01:55,031
+punto de ajuste; meseta, cuando
+
+61
+00:01:55,031 --> 00:01:56,847
+lo alcanza; y defervescencia,
+
+62
+00:01:56,847 --> 00:01:58,822
+cuando el punto de ajuste baja y
+
+63
+00:01:58,822 --> 00:02:00,025
+aparecen sudoración y
+
+64
+00:02:00,025 --> 00:02:01,137
+vasodilatación.
+
+65
+00:02:02,037 --> 00:02:04,013
+Los AINEs y el paracetamol
+
+66
+00:02:04,013 --> 00:02:06,448
+inhiben la COX y bajan la PGE2;
+
+67
+00:02:06,448 --> 00:02:08,625
+los glucocorticoides inhiben la
+
+68
+00:02:08,625 --> 00:02:11,289
+fosfolipasa A2 y las citocinas.
+
+69
+00:02:11,289 --> 00:02:13,466
+Así se normaliza el punto de
+
+70
+00:02:13,466 --> 00:02:15,958
+ajuste. En la hipertermia no
+
+71
+00:02:15,958 --> 00:02:18,851
+sirven: se usan medios físicos.
+
+72
+00:02:19,751 --> 00:02:21,794
+Por cada grado, la frecuencia
+
+73
+00:02:21,794 --> 00:02:23,836
+cardiaca sube unos 10 lpm y el
+
+74
+00:02:23,836 --> 00:02:26,051
+consumo de oxígeno, cerca de 10
+
+75
+00:02:26,051 --> 00:02:28,217
+%. Fiebre sin taquicardia:
+
+76
+00:02:28,217 --> 00:02:30,285
+piensa en el signo de Faget,
+
+77
+00:02:30,285 --> 00:02:31,958
+como en la tifoidea.
+
+78
+00:02:31,958 --> 00:02:33,533
+Y arriba de 41.5 °C es
+
+79
+00:02:33,533 --> 00:02:34,493
+hiperpirexia:
+
+80
+00:02:34,493 --> 00:02:35,674
+una urgencia.
+
+81
+00:02:36,574 --> 00:02:37,883
+En resumen:
+
+82
+00:02:37,883 --> 00:02:41,395
+LPS, citocinas, OVLT, COX-2,
+
+83
+00:02:41,395 --> 00:02:44,563
+PGE2, receptor EP3 y aumento del
+
+84
+00:02:44,563 --> 00:02:47,455
+punto de ajuste; luego el cuerpo
+
+85
+00:02:47,455 --> 00:02:50,140
+produce y conserva calor.
+
+86
+00:02:51,040 --> 00:02:52,349
+Guarda este video para tu
+
+87
+00:02:52,349 --> 00:02:53,365
+próximo examen.
+
+88
+00:02:53,365 --> 00:02:54,850
+¿Qué fisiopatología quieres que
+
+89
+00:02:54,850 --> 00:02:55,944
+explique después?
+
+90
+00:02:55,944 --> 00:02:57,331
+Déjalo en los comentarios y
+
+91
+00:02:57,331 --> 00:02:58,484
+sígueme para más.
