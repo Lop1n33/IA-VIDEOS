@@ -1,9 +1,8 @@
-GUION PARA ELEVENLABS — CÓMO LEER UN ECG EN MENOS DE 3 MINUTOS
-Las siglas y los números están escritos como se pronuncian en español (cu erre ese, a ve efe,
-de dos, ese te, cero punto doce...) para que ElevenLabs no los lea en inglés.
-Los subtítulos del video los muestran en su forma escrita (QRS, aVF, DII, ST, 0.12).
-Genera un audio por escena y colócalo en el tiempo indicado, o pásame los audios
-(escena_01.mp3 ... escena_13.mp3) y re-sincronizo el video.
+GUION PARA ELEVENLABS — FISIOPATOLOGÍA DE LA FIEBRE
+Las siglas están escritas como se pronuncian en español (interleucina uno beta, ciclooxigenasa dos,
+prostaglandina E dos, receptores E P tres, ene efe kappa be...) para que la voz no las lea en inglés.
+Los subtítulos del video las muestran en su forma escrita (IL-1β, COX-2, PGE2, EP3, NF-κB).
+Genera un audio por escena (escena_01 ... escena_13) y colócalo en el tiempo indicado.
 
 [ESCENA 01 — ¿Cómo se produce la fiebre?]  empieza en 0:00.25  (voz aprox. 8.7s)
 Todos la hemos tenido, pero ¿sabes cómo se produce la fiebre? No es que el cuerpo se sobrecaliente: es el hipotálamo subiendo su termostato. Vamos paso a paso.
