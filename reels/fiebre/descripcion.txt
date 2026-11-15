@@ -1,0 +1,54 @@
+=====================================================================
+DESCRIPCIÓN PARA INSTAGRAM (REELS)
+=====================================================================
+
+¿Cómo se produce la fiebre? 🌡️ No es que el cuerpo se "sobrecaliente": es el hipotálamo subiendo su termostato 🧠
+
+La cascada completa en 5 pasos 👇
+1️⃣ Pirógeno exógeno → LPS de gramnegativos, reconocido por TLR4 en el macrófago → NF-κB
+2️⃣ Pirógenos endógenos → IL-1β, IL-6 y TNF-α (no cruzan la BHE)
+3️⃣ OVLT → endotelio sin BHE: fosfolipasa A₂ + COX-2 → ácido araquidónico → PGE₂
+4️⃣ Receptor EP3 → ↓AMPc en neuronas preópticas → ↑ set point
+5️⃣ Respuesta efectora → vasoconstricción, escalofríos, grasa parda (UCP1) y conducta → la T sube hasta el nuevo set point
+
+📈 Fases: escalofrío (T < SP) → meseta (T = SP) → defervescencia (T > SP: sudoración y vasodilatación)
+💊 Antipiréticos: AINEs y paracetamol inhiben COX (↓PGE₂); glucocorticoides inhiben PLA₂ y citocinas
+❗ Fiebre ≠ hipertermia: en la hipertermia el set point es normal y los antipiréticos NO sirven → medios físicos
+
+🩺 Perlas: +1 °C ≈ +10 lpm y ≈ +10 % de VO₂ · Fiebre sin taquicardia = signo de Faget (tifoidea) · > 41.5 °C = hiperpirexia, urgencia
+
+📌 Guárdalo para tu examen de fisiopatología y compártelo con tu equipo de estudio.
+💬 ¿Qué fisiopatología quieres que explique después? Déjala en los comentarios.
+
+⚠️ Contenido educativo. No sustituye el juicio clínico ni las guías de tu institución.
+
+#fiebre #fisiopatologia #fisiologia #medicina #estudiantedemedicina #medicinainterna #infectologia #pediatria #urgencias #enfermeria #internado #medstudent #aprendemedicina #hipotalamo #prostaglandinas #citocinas #termorregulacion #inmunologia
+
+=====================================================================
+DESCRIPCIÓN CORTA (TIKTOK / YOUTUBE SHORTS)
+=====================================================================
+
+¿Cómo se produce la fiebre? 🌡️ LPS → IL-1β/IL-6/TNF-α → OVLT → COX-2 → PGE₂ → EP3 → ↑ set point. Fases, antipiréticos, fiebre vs hipertermia y perlas clínicas. Guárdalo para tu examen 📌 ¿Qué tema sigue? 👇
+#fiebre #fisiopatologia #medicina #estudiantedemedicina #medtok #enfermeria #aprendeentiktok
+
+=====================================================================
+TÍTULO (YOUTUBE SHORTS)
+=====================================================================
+
+¿Cómo se produce la fiebre? Fisiopatología completa en 5 pasos (para estudiantes de medicina)
+
+=====================================================================
+TÍTULO ALTERNATIVO (más gancho)
+=====================================================================
+
+La fiebre NO es que te "sobrecalientes": así la produce tu hipotálamo 🧠🌡️
+
+=====================================================================
+TEXTO DE LA MINIATURA (si la editas en otra app)
+=====================================================================
+
+Etiqueta: FISIOPATOLOGÍA
+Título:   ¿Cómo se produce la fiebre?
+Visual:   termómetro 39.4 °C + termostato con ↑ SET POINT
+Cascada:  LPS → IL-1β → PGE₂ → EP3 → ↑SP
+Sello:    LA CASCADA COMPLETA EN 5 PASOS
