@@ -1,0 +1,74 @@
+GUION PARA ELEVENLABS — CÓMO LEER UN ECG EN MENOS DE 3 MINUTOS
+Las siglas y los números están escritos como se pronuncian en español (cu erre ese, a ve efe,
+de dos, ese te, cero punto doce...) para que ElevenLabs no los lea en inglés.
+Los subtítulos del video los muestran en su forma escrita (QRS, aVF, DII, ST, 0.12).
+Genera un audio por escena y colócalo en el tiempo indicado, o pásame los audios
+(escena_01.mp3 ... escena_13.mp3) y re-sincronizo el video.
+
+[ESCENA 01 — ¿Cómo se produce la fiebre?]  empieza en 0:00.25  (voz aprox. 9.0s)
+Todos la hemos tenido, pero ¿sabes cómo se produce la fiebre? No es que el cuerpo se sobrecaliente: es el hipotálamo subiendo su termostato. Vamos paso a paso.
+
+[ESCENA 02 — Fiebre vs hipertermia]  empieza en 0:10.16  (voz aprox. 12.5s)
+La fiebre es una temperatura central de treinta y ocho grados o más, por un aumento del punto de ajuste hipotalámico. En la hipertermia, el punto de ajuste es normal: falla la pérdida de calor y los antipiréticos no sirven.
+
+[ESCENA 03 — El termostato hipotalámico]  empieza en 0:23.52  (voz aprox. 10.5s)
+El centro termorregulador está en el área preóptica del hipotálamo anterior. Fija un punto de ajuste cercano a treinta y siete grados, equilibrando la producción y la pérdida de calor.
+
+[ESCENA 04 — Pirógenos exógenos]  empieza en 0:34.93  (voz aprox. 13.2s)
+Paso uno: todo empieza con un pirógeno exógeno, como el lipopolisacárido de las bacterias gramnegativas. Los macrófagos lo reconocen mediante el receptor tipo Toll cuatro, que activa al factor de transcripción ene efe kappa be.
+
+[ESCENA 05 — Pirógenos endógenos]  empieza en 0:49.01  (voz aprox. 13.0s)
+Paso dos: el macrófago libera pirógenos endógenos: las citocinas interleucina uno beta, interleucina seis y factor de necrosis tumoral alfa. Viajan por la sangre hasta el cerebro, pero no cruzan la barrera hematoencefálica.
+
+[ESCENA 06 — OVLT y prostaglandina E₂]  empieza en 1:02.96  (voz aprox. 13.7s)
+Paso tres: actúan en el órgano vascular de la lámina terminal, una zona sin barrera hematoencefálica. Ahí, el endotelio activa la fosfolipasa A dos y la ciclooxigenasa dos, que convierten el ácido araquidónico en prostaglandina E dos.
+
+[ESCENA 07 — Sube el set point]  empieza en 1:17.61  (voz aprox. 13.1s)
+Paso cuatro: la prostaglandina E dos se une a los receptores E P tres de las neuronas preópticas, disminuye el AMP cíclico y eleva el punto de ajuste. Ahora, para el hipotálamo, treinta y siete grados es demasiado frío.
+
+[ESCENA 08 — Producir y conservar calor]  empieza en 1:31.60  (voz aprox. 12.2s)
+Paso cinco: el cuerpo responde como si tuviera frío: vasoconstricción periférica, escalofríos, termogénesis en la grasa parda y conductas como buscar abrigo. La temperatura sube hasta el nuevo punto de ajuste.
+
+[ESCENA 09 — Las 3 fases de la fiebre]  empieza en 1:44.67  (voz aprox. 12.4s)
+Por eso la fiebre tiene tres fases: escalofrío, cuando la temperatura está por debajo del punto de ajuste; meseta, cuando lo alcanza; y defervescencia, cuando el punto de ajuste baja y aparecen sudoración y vasodilatación.
+
+[ESCENA 10 — ¿Cómo actúan los antipiréticos?]  empieza en 1:58.00  (voz aprox. 15.6s)
+Los antiinflamatorios no esteroideos y el paracetamol inhiben la ciclooxigenasa y bajan la prostaglandina E dos; los glucocorticoides inhiben la fosfolipasa A dos y las citocinas. Así se normaliza el punto de ajuste. En la hipertermia no sirven: se usan medios físicos.
+
+[ESCENA 11 — Perlas clínicas]  empieza en 2:14.46  (voz aprox. 15.7s)
+Por cada grado, la frecuencia cardiaca sube unos diez latidos por minuto, y el consumo de oxígeno, cerca de un diez por ciento. Fiebre sin taquicardia: piensa en el signo de Faget, como en la tifoidea. Y arriba de cuarenta y uno punto cinco grados es hiperpirexia: una urgencia.
+
+[ESCENA 12 — La cascada de la fiebre]  empieza en 2:31.02  (voz aprox. 12.5s)
+En resumen: lipopolisacárido, citocinas, órgano vascular de la lámina terminal, ciclooxigenasa dos, prostaglandina E dos, receptor E P tres, y aumento del punto de ajuste; luego el cuerpo produce y conserva calor.
+
+[ESCENA 13 — ¿Te sirvió?]  empieza en 2:44.46  (voz aprox. 7.6s)
+Guarda este video para tu próximo examen. ¿Qué fisiopatología quieres que explique después? Déjalo en los comentarios y sígueme para más.
+
+
+TEXTO COMPLETO (para pegar de una sola vez):
+
+Todos la hemos tenido, pero ¿sabes cómo se produce la fiebre? No es que el cuerpo se sobrecaliente: es el hipotálamo subiendo su termostato. Vamos paso a paso.
+
+La fiebre es una temperatura central de treinta y ocho grados o más, por un aumento del punto de ajuste hipotalámico. En la hipertermia, el punto de ajuste es normal: falla la pérdida de calor y los antipiréticos no sirven.
+
+El centro termorregulador está en el área preóptica del hipotálamo anterior. Fija un punto de ajuste cercano a treinta y siete grados, equilibrando la producción y la pérdida de calor.
+
+Paso uno: todo empieza con un pirógeno exógeno, como el lipopolisacárido de las bacterias gramnegativas. Los macrófagos lo reconocen mediante el receptor tipo Toll cuatro, que activa al factor de transcripción ene efe kappa be.
+
+Paso dos: el macrófago libera pirógenos endógenos: las citocinas interleucina uno beta, interleucina seis y factor de necrosis tumoral alfa. Viajan por la sangre hasta el cerebro, pero no cruzan la barrera hematoencefálica.
+
+Paso tres: actúan en el órgano vascular de la lámina terminal, una zona sin barrera hematoencefálica. Ahí, el endotelio activa la fosfolipasa A dos y la ciclooxigenasa dos, que convierten el ácido araquidónico en prostaglandina E dos.
+
+Paso cuatro: la prostaglandina E dos se une a los receptores E P tres de las neuronas preópticas, disminuye el AMP cíclico y eleva el punto de ajuste. Ahora, para el hipotálamo, treinta y siete grados es demasiado frío.
+
+Paso cinco: el cuerpo responde como si tuviera frío: vasoconstricción periférica, escalofríos, termogénesis en la grasa parda y conductas como buscar abrigo. La temperatura sube hasta el nuevo punto de ajuste.
+
+Por eso la fiebre tiene tres fases: escalofrío, cuando la temperatura está por debajo del punto de ajuste; meseta, cuando lo alcanza; y defervescencia, cuando el punto de ajuste baja y aparecen sudoración y vasodilatación.
+
+Los antiinflamatorios no esteroideos y el paracetamol inhiben la ciclooxigenasa y bajan la prostaglandina E dos; los glucocorticoides inhiben la fosfolipasa A dos y las citocinas. Así se normaliza el punto de ajuste. En la hipertermia no sirven: se usan medios físicos.
+
+Por cada grado, la frecuencia cardiaca sube unos diez latidos por minuto, y el consumo de oxígeno, cerca de un diez por ciento. Fiebre sin taquicardia: piensa en el signo de Faget, como en la tifoidea. Y arriba de cuarenta y uno punto cinco grados es hiperpirexia: una urgencia.
+
+En resumen: lipopolisacárido, citocinas, órgano vascular de la lámina terminal, ciclooxigenasa dos, prostaglandina E dos, receptor E P tres, y aumento del punto de ajuste; luego el cuerpo produce y conserva calor.
+
+Guarda este video para tu próximo examen. ¿Qué fisiopatología quieres que explique después? Déjalo en los comentarios y sígueme para más.
